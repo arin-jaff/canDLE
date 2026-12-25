@@ -1,0 +1,65 @@
+{
+  "id": "tech",
+  "answer": {
+    "ticker": "TECH",
+    "name": "Bio-Techne Corp"
+  },
+  "basePrice": 72.99,
+  "basePrices": {
+    "1y": 72.99,
+    "1m": 72.99,
+    "5y": 72.99,
+    "10y": 72.99
+  },
+  "charts": {
+    "1y": [
+      [
+        1796101200,
+        -0.15,
+        0.01,
+        -0.22,
+        0.0
+      ]
+    ],
+    "1m": [
+      [
+        1796101200,
+        -0.15,
+        0.01,
+        -0.22,
+        0.0
+      ]
+    ],
+    "5y": [
+      [
+        1796101200,
+        -0.15,
+        0.01,
+        -0.22,
+        0.0
+      ]
+    ],
+    "10y": [
+      [
+        1796101200,
+        -0.15,
+        0.01,
+        -0.22,
+        0.0
+      ]
+    ]
+  },
+  "hints": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "marketCapRange": "Large Cap ($10B-$200B)",
+    "hqCountry": "United States",
+    "description": "The companyoration, together with its subsidiaries, develops, manufactures, and sells life science reagents, analytical instruments, and services for the research, diagnostics, and bioprocessing markets worldwide.",
+    "funFact1": "",
+    "funFact2": "",
+    "ipoYear": 2026,
+    "high52w": 73.0,
+    "low52w": 72.83
+  },
+  "difficulty": 3
+}
